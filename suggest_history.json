@@ -3798,5 +3798,1305 @@
    "2026-W48"
   ],
   "group": "Hip-Hop / Rap"
+ },
+ "outofnowhere|metaform": {
+  "t": "Out Of Nowhere",
+  "a": "Metaform",
+  "id": "4Y2ryQsYU1ooVG32tdkGDF",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "House"
+ },
+ "shifted|illo": {
+  "t": "Shifted",
+  "a": "il:lo",
+  "id": "5HjXOF9KJRWGaahTPm1PMP",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "House"
+ },
+ "beltenebros|joeyfehrenbach": {
+  "t": "Beltenebros",
+  "a": "Joey Fehrenbach",
+  "id": "5pYq01kTWZtvcXsHXDC2Cy",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "House"
+ },
+ "whenitslate|catchingflies": {
+  "t": "When It's Late - Mixed",
+  "a": "Catching Flies",
+  "id": "5xN0N5KQSvIpLMYYIzQqda",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "House"
+ },
+ "ghostvoices|lane8": {
+  "t": "Ghost Voices - Lane 8 Remix",
+  "a": "Lane 8",
+  "id": "5TSwDA5UvNPnBu1maDYbDi",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "House"
+ },
+ "neverlookback|borisbrejcha": {
+  "t": "Never Look Back - Edit",
+  "a": "Boris Brejcha",
+  "id": "7GxG0Ef0IwEkRZokGzi7y0",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "House"
+ },
+ "enwava|micoroulo": {
+  "t": "Enwava",
+  "a": "Mico Roulo",
+  "id": "5Ly4dme55AoeXAdgZAQXaf",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "House"
+ },
+ "zodiac|agentsoftime": {
+  "t": "Zodiac",
+  "a": "Agents Of Time",
+  "id": "1yZBuUYcA0Ug7Y7ImNdhwt",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "House"
+ },
+ "holdingon|lolozouai": {
+  "t": "Holding On",
+  "a": "Lolo Zouaï",
+  "id": "7lhZ0KbzzvZ0dB3H62STFy",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "House"
+ },
+ "pwdrblu|kx5": {
+  "t": "pwdr Blu (feat. Brother.)",
+  "a": "Kx5",
+  "id": "6HIAIAWnanFhBtmIjtAtAr",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "House"
+ },
+ "nightfall|meteorsightseeing": {
+  "t": "Nightfall (feat. SATORI)",
+  "a": "Meteor Sightseeing",
+  "id": "64uLXlGbFf3tYdSP4fJgtu",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Downtempo / Chill / Ambient"
+ },
+ "firstdreamcalledocean|helios": {
+  "t": "First Dream Called Ocean",
+  "a": "Helios",
+  "id": "5WjiNbysUmRm8viOjauZo5",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Downtempo / Chill / Ambient"
+ },
+ "fridaymorning|khruangbin": {
+  "t": "Friday Morning - Radio Edit",
+  "a": "Khruangbin",
+  "id": "0wPnWb6mRXwZ3SZTRskvsJ",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Downtempo / Chill / Ambient"
+ },
+ "throughclouds|goldpanda": {
+  "t": "Through Clouds",
+  "a": "Gold Panda",
+  "id": "5tOMmDeY9GlFtrJB1KjX51",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Downtempo / Chill / Ambient"
+ },
+ "rollingstonetolandslide|tmjuke": {
+  "t": "Rolling Stone to Landslide",
+  "a": "TM Juke",
+  "id": "6TaLYoQWeYLdM45yUDY0zh",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Downtempo / Chill / Ambient"
+ },
+ "youdrivemecrazy|waldeck": {
+  "t": "You drive me crazy",
+  "a": "Waldeck",
+  "id": "34nLrM7N7AWHiJY45XkIpA",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Downtempo / Chill / Ambient"
+ },
+ "inthemountainofbliss|asagaya": {
+  "t": "In the Mountain of Bliss",
+  "a": "Asagaya",
+  "id": "4xhDrScLWTCxjYCGm6oqit",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Downtempo / Chill / Ambient"
+ },
+ "nothinglefttosay|poldoore": {
+  "t": "Nothing Left To Say - Remix",
+  "a": "Poldoore",
+  "id": "0Ca3hb5dzoyBphFG9nhm4L",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Downtempo / Chill / Ambient"
+ },
+ "thesea|morcheeba": {
+  "t": "The Sea",
+  "a": "Morcheeba",
+  "id": "7MRI6ZNv3neLVYy2kQ91nQ",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Downtempo / Chill / Ambient"
+ },
+ "looseends|hardkandy": {
+  "t": "Loose Ends",
+  "a": "Hardkandy",
+  "id": "1o50CCvKfrhDFpsS2bDGCR",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Downtempo / Chill / Ambient"
+ },
+ "megalith|temples": {
+  "t": "Megalith",
+  "a": "Temples",
+  "id": "1RGCjYn9HNkP3mAWqGZjmz",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Rock / Alternative"
+ },
+ "cryogen|muse": {
+  "t": "Cryogen",
+  "a": "Muse",
+  "id": "7vZ9v4c0ft0ro30awMw32V",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Rock / Alternative"
+ },
+ "distantlove|kollektivturmstrasse": {
+  "t": "Distant Love",
+  "a": "Kollektiv Turmstrasse",
+  "id": "2l0emhOFWPN5sMc8DWybB3",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Rock / Alternative"
+ },
+ "zinc|hvob": {
+  "t": "Zinc - Vril Remix",
+  "a": "HVOB",
+  "id": "5RnDX8ai4xoxmgrZz4mBMp",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Rock / Alternative"
+ },
+ "zigzag|nto": {
+  "t": "Zig Zag - MEUTE Version",
+  "a": "NTO",
+  "id": "2uF8ttN1erAJjtuotGftAe",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Rock / Alternative"
+ },
+ "benedictus|simongarfunkel": {
+  "t": "Benedictus",
+  "a": "Simon & Garfunkel",
+  "id": "1w6tyJVF4LZunYX3ZtPgJd",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Rock / Alternative"
+ },
+ "synchronicityii|thepolice": {
+  "t": "Synchronicity II - Extended Version",
+  "a": "The Police",
+  "id": "6502fFKurpatFjCVvuvszM",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Rock / Alternative"
+ },
+ "lastnightyouwereadream|lordhuron": {
+  "t": "Last Night You Were A Dream",
+  "a": "Lord Huron",
+  "id": "7kHDmfmjPIT1GzUxylb2Es",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Rock / Alternative"
+ },
+ "temptationgreetsyoulikeyournaughtyfriend|arcticmonkeys": {
+  "t": "Temptation Greets You Like Your Naughty Friend",
+  "a": "Arctic Monkeys",
+  "id": "0j3AgwHeoqudbV5ru5wNwT",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Rock / Alternative"
+ },
+ "saharacowboy|arcdesoleil": {
+  "t": "Sahara Cowboy",
+  "a": "Arc De Soleil",
+  "id": "5pttxADQauH42FAnTiHSh8",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Rock / Alternative"
+ },
+ "flowerofskin|edwardperraud": {
+  "t": "Flower of Skin",
+  "a": "Edward Perraud",
+  "id": "7FwhD8SfbFtGDAEdyl5NIg",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Jazz"
+ },
+ "ifyoudontknow|us3": {
+  "t": "If You Don't Know",
+  "a": "Us3",
+  "id": "4fIrJpLTloXwya45hIrgy8",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Jazz"
+ },
+ "fancydancer|bobbihumphrey": {
+  "t": "Fancy Dancer",
+  "a": "Bobbi Humphrey",
+  "id": "17gs4SRXnoBiDISkgW7nrp",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Jazz"
+ },
+ "electricyerevan|jguero": {
+  "t": "Electric Yerevan",
+  "a": "J Güero",
+  "id": "6WrBkG4RSNOSIK1mucTV0h",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Jazz"
+ },
+ "highwaystar|generationaxe": {
+  "t": "Highway Star",
+  "a": "Generation Axe",
+  "id": "2XwWb4XDwRUqnWhgNf6R5F",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Jazz"
+ },
+ "theverythoughtofyou|joeyalexander": {
+  "t": "The Very Thought of You",
+  "a": "Joey Alexander",
+  "id": "6gt1TpnTRiTyZPNKj9DLWf",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Jazz"
+ },
+ "alfonsinayelmar|avishaicohen": {
+  "t": "Alfonsina y el mar",
+  "a": "Avishai Cohen",
+  "id": "4eFtuH81DNNCL3F2DnMK0I",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Jazz"
+ },
+ "levelone|sungazer": {
+  "t": "Level One",
+  "a": "Sungazer",
+  "id": "70G4aQOnAN9mnVtEa4qHe0",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Jazz"
+ },
+ "youremy|sticksstonez": {
+  "t": "You're My",
+  "a": "Sticks & Stonez",
+  "id": "7reX35Qt5uap48Bx0pLWn3",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Jazz"
+ },
+ "intentions|maxsinal": {
+  "t": "Intentions",
+  "a": "Max Sinàl",
+  "id": "76kCo3WroLOITrVujtYmaW",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Jazz"
+ },
+ "memoryarc|rivalconsoles": {
+  "t": "Memory Arc",
+  "a": "Rival Consoles",
+  "id": "0SDh7AAKlUSzzzXfuB1aVw",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Electronic (other)"
+ },
+ "skater|fourtet": {
+  "t": "Skater",
+  "a": "Four Tet",
+  "id": "2zmpcYAM15byqlySCB64ua",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Electronic (other)"
+ },
+ "dumbguitar|mountkimbie": {
+  "t": "Dumb Guitar - Live in Heidelberg",
+  "a": "Mount Kimbie",
+  "id": "6GzbBEK87UF2KY0m5l5dgp",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Electronic (other)"
+ },
+ "slam|plaid": {
+  "t": "Slam",
+  "a": "Plaid",
+  "id": "7AMYC0npz0JztKn0ejI38b",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Electronic (other)"
+ },
+ "eyesdown|bonobo": {
+  "t": "Eyesdown",
+  "a": "Bonobo",
+  "id": "0XiHcuUEf1wmvmX1cOaVR9",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Electronic (other)"
+ },
+ "chinhippy|squarepusher": {
+  "t": "Chin Hippy",
+  "a": "Squarepusher",
+  "id": "2QbxLwgJ4EaQnwbbXD0HAk",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Electronic (other)"
+ },
+ "hearts|bayledges": {
+  "t": "Hearts",
+  "a": "Bay Ledges",
+  "id": "2xz6T0QL3EnHgcIc3NnCzF",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Electronic (other)"
+ },
+ "freedomintruth|tommyguerrero": {
+  "t": "Freedom in Truth - Freedom in Truth : Recorded in '94",
+  "a": "Tommy Guerrero",
+  "id": "6NjmFcr6KYRsS4fsa1EkeG",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Electronic (other)"
+ },
+ "thelodge|jonkennedy": {
+  "t": "The Lodge",
+  "a": "Jon Kennedy",
+  "id": "7wHra1y2OoG90v0Nxhdt3j",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Electronic (other)"
+ },
+ "teardrops|neilfrances": {
+  "t": "Teardrops",
+  "a": "NEIL FRANCES",
+  "id": "3GdogCZTpPHBODiiEJbqQm",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Electronic (other)"
+ },
+ "darksideofmyroom|extrawelt": {
+  "t": "Dark Side of My Room",
+  "a": "Extrawelt",
+  "id": "3sI8NYm4cWUgYrrv0ZkQX2",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Techno"
+ },
+ "thevanishing|patricebaumel": {
+  "t": "The Vanishing",
+  "a": "Patrice Bäumel",
+  "id": "4ZQTt7Dv6RUFzK3FogIVDm",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Techno"
+ },
+ "athousandnights|gregortresher": {
+  "t": "A Thousand Nights",
+  "a": "Gregor Tresher",
+  "id": "5PFx3hjH2REjYpbDqzEXaA",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Techno"
+ },
+ "dangerousfeelings|adriatique": {
+  "t": "Dangerous Feelings",
+  "a": "Adriatique",
+  "id": "1TgOrY29FgE0qSv1Odn7xF",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Techno"
+ },
+ "whatyourunningfrom|monolink": {
+  "t": "What You Running From",
+  "a": "Monolink",
+  "id": "2EFwTNvahjuWiSghwA2J4K",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Techno"
+ },
+ "spicy|borisbrejcha": {
+  "t": "Spicy (feat. Ginger) - Edit",
+  "a": "Boris Brejcha",
+  "id": "6UhZJArgiJb82pkfOuQ54a",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Techno"
+ },
+ "behindthehourglass|avatism": {
+  "t": "Behind The Hourglass - Alex Smoke Remix",
+  "a": "Avatism",
+  "id": "23Iwn90q5O0ilssCb1N3gt",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Techno"
+ },
+ "lll|stephanbodzin": {
+  "t": "LLL - Ben Böhmer Remix (Live At The Roundhouse, London)",
+  "a": "Stephan Bodzin",
+  "id": "3hZKkEgHhYXRjqNOdocItT",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Techno"
+ },
+ "sunsetdrive|stereoclip": {
+  "t": "Sunset Drive",
+  "a": "Stereoclip",
+  "id": "7zybSU9tFO9HNlwmGF7stc",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Techno"
+ },
+ "thewizardofus|andhim": {
+  "t": "The Wizard of Us",
+  "a": "andhim",
+  "id": "58RD9QY7G39wmw7mG725Xj",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Techno"
+ },
+ "aurora|camokrooked": {
+  "t": "Aurora - Justin Hawkes Remix",
+  "a": "Camo & Krooked",
+  "id": "1D3aOZY8DLQ5faOuMAgW30",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Funk / Soul / R&B"
+ },
+ "somebodystopme|stateofmind": {
+  "t": "Somebody Stop Me - Smooth Remix",
+  "a": "State of Mind",
+  "id": "0L7cZ1klAyJ2UNwRMDrpIM",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Funk / Soul / R&B"
+ },
+ "extraction|blacksunempire": {
+  "t": "Extraction",
+  "a": "Black Sun Empire",
+  "id": "4qTKUKs5NOhqmQmbourddS",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Funk / Soul / R&B"
+ },
+ "cantshakethisfeeling|grum": {
+  "t": "Can't Shake This Feeling",
+  "a": "Grum",
+  "id": "14GSDgA0XexhGjYk9iKYg0",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Funk / Soul / R&B"
+ },
+ "backinmylife|chucklove": {
+  "t": "Back In My Life",
+  "a": "Chuck Love",
+  "id": "4pccdce9JzlqgbLybeewr8",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Funk / Soul / R&B"
+ },
+ "withoutlies|aeroplane": {
+  "t": "Without Lies - Breakbot Remix",
+  "a": "Aeroplane",
+  "id": "6clcFbQhBpjfMUMCMLDWme",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Funk / Soul / R&B"
+ },
+ "4533|lcdsoundsystem": {
+  "t": "45:33 - Padded Cell Remix",
+  "a": "LCD Soundsystem",
+  "id": "5jgFcGWH5Guy8awVs0Ax3j",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Funk / Soul / R&B"
+ },
+ "oblivion|tameimpala": {
+  "t": "Oblivion",
+  "a": "Tame Impala",
+  "id": "1grOl5UNPBMDtrW96KbNdH",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Funk / Soul / R&B"
+ },
+ "naturalblues|moby": {
+  "t": "Natural Blues - Perfecto Remix",
+  "a": "Moby",
+  "id": "1bsawpM1UdeklF7Z1zb12f",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Funk / Soul / R&B"
+ },
+ "starlighter|jupiter": {
+  "t": "Starlighter",
+  "a": "Jupiter",
+  "id": "7i5LIw3UC2WgqIp798GGx6",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Funk / Soul / R&B"
+ },
+ "coldmess|prateekkuhad": {
+  "t": "cold/mess",
+  "a": "Prateek Kuhad",
+  "id": "7uhINGViZPygI2AljxO8KN",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Indian / South Asian"
+ },
+ "baarishein|anuvjain": {
+  "t": "Baarishein",
+  "a": "Anuv Jain",
+  "id": "3WLJ7D5kh44K5eJ1NqZQ6W",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Indian / South Asian"
+ },
+ "freezing|petercatrecordingco": {
+  "t": "Freezing",
+  "a": "Peter Cat Recording Co.",
+  "id": "4xy57dr5jglPfRqAZn0wiw",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Indian / South Asian"
+ },
+ "origin|dualistinquiry": {
+  "t": "Origin",
+  "a": "Dualist Inquiry",
+  "id": "4gz1KI9TrIL6SSz53zRslY",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Indian / South Asian"
+ },
+ "wyoming|colortherapy": {
+  "t": "Wyoming",
+  "a": "Color Therapy",
+  "id": "2Oiw3mVfC2Y2hOWctH8w88",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Indian / South Asian"
+ },
+ "xxv|brokeforfree": {
+  "t": "Xxv",
+  "a": "Broke For Free",
+  "id": "5yz3PTBGu7hCqUolt0xYgs",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Indian / South Asian"
+ },
+ "vulnerable|dhruv": {
+  "t": "vulnerable",
+  "a": "Dhruv",
+  "id": "4MiZmaNIbvO7yY8UltCATD",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Indian / South Asian"
+ },
+ "wahinkawahin|lifafa": {
+  "t": "Wahin Ka Wahin",
+  "a": "Lifafa",
+  "id": "4ezXXcPdzmOwjfBTR3m2Zg",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Indian / South Asian"
+ },
+ "phantomlimb|fuckbuttons": {
+  "t": "Phantom Limb",
+  "a": "Fuck Buttons",
+  "id": "1Y9iQ5KK8zsZRo3ZBHU5b6",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Indian / South Asian"
+ },
+ "fireworks|dntel": {
+  "t": "Fireworks - Remastered",
+  "a": "Dntel",
+  "id": "525Pwm0RCTedCyZ0Mc1r5o",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Indian / South Asian"
+ },
+ "alonetonight|abovebeyond": {
+  "t": "Alone Tonight",
+  "a": "Above & Beyond",
+  "id": "1U7rQQ5otjJPuAMMK49MMI",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Trance / Psy"
+ },
+ "mazeofmemories|lynnic": {
+  "t": "Maze Of Memories",
+  "a": "Lynnic",
+  "id": "4ynY3o2BtztX3AdESEe3St",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Trance / Psy"
+ },
+ "theyneedus|arnej": {
+  "t": "They Need Us",
+  "a": "Arnej",
+  "id": "3miMpESaiTkNxkjdx8O6NN",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Trance / Psy"
+ },
+ "cantgoback|astrality": {
+  "t": "Can't Go Back",
+  "a": "Astrality",
+  "id": "2MjUXeQsfJAFhSXvpojmQX",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Trance / Psy"
+ },
+ "finewithoutyou|arminvanbuuren": {
+  "t": "Fine Without You",
+  "a": "Armin van Buuren",
+  "id": "7wpNHy7J4yc5Y3lXlnbI3F",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Trance / Psy"
+ },
+ "yourenotalone|atb": {
+  "t": "You're Not Alone",
+  "a": "ATB",
+  "id": "1DSP4ICbBkSOuoGq0lYQwR",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Trance / Psy"
+ },
+ "denial|airbase": {
+  "t": "Denial",
+  "a": "Airbase",
+  "id": "0ELbE2BnikFD3A5vQiKnNA",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Trance / Psy"
+ },
+ "dakota|junoreactor": {
+  "t": "Dakota (G.M.S. Remix)",
+  "a": "Juno Reactor",
+  "id": "4Dn0me9RU77XqwreuGGaC5",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Trance / Psy"
+ },
+ "timecircles|huvanetwork": {
+  "t": "Time Circles (Live)",
+  "a": "H.U.V.A. Network",
+  "id": "3vvougbBWlM2O6Z6keVEKw",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Trance / Psy"
+ },
+ "inmotion|solarfields": {
+  "t": "In Motion - Good Morning Edit / 2014 Remaster",
+  "a": "Solar Fields",
+  "id": "1ahH3MYCGIPlYMTJZXDWYA",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Trance / Psy"
+ },
+ "epilogue|ramindjawadi": {
+  "t": "Epilogue",
+  "a": "Ramin Djawadi",
+  "id": "7rpmOA28I93wrcdTBW8KBY",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Classical / Soundtrack"
+ },
+ "eldesierto|hermanosgutierrez": {
+  "t": "El Desierto",
+  "a": "Hermanos Gutiérrez",
+  "id": "4n43ebf65py16HBxe9rIkl",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Classical / Soundtrack"
+ },
+ "meanttobe|jamesheather": {
+  "t": "Meant To Be - Voces8 Rework",
+  "a": "James Heather",
+  "id": "1uw4O9uxbVVzLxGCLrpMLk",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Classical / Soundtrack"
+ },
+ "wyte|benlukasboysen": {
+  "t": "Wyte - Bonus Track",
+  "a": "Ben Lukas Boysen",
+  "id": "3WOlAgAxvh8oxGUgZLYB18",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Classical / Soundtrack"
+ },
+ "londonbridges|grandbrothers": {
+  "t": "London Bridges",
+  "a": "Grandbrothers",
+  "id": "6h3NclauCIt8Gh6LOtAhWV",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Classical / Soundtrack"
+ },
+ "release|poppyackroyd": {
+  "t": "Release",
+  "a": "Poppy Ackroyd",
+  "id": "0NVPUTvintACMMqocvcR62",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Classical / Soundtrack"
+ },
+ "paraiso|gizmovarillas": {
+  "t": "Paraiso",
+  "a": "Gizmo Varillas",
+  "id": "6eooWeZ10qf1hbl4OlCcG4",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Classical / Soundtrack"
+ },
+ "abigel|lordsoflounge": {
+  "t": "Abigél",
+  "a": "Lords of Lounge",
+  "id": "2oMUzb88fFBmB56ye97gAW",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Classical / Soundtrack"
+ },
+ "truenorth|chequerboard": {
+  "t": "True North",
+  "a": "Chequerboard",
+  "id": "56xkEAOHzucwcNbbl6ip7c",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Classical / Soundtrack"
+ },
+ "santeealley|lalom": {
+  "t": "Santee Alley",
+  "a": "LA LOM",
+  "id": "4AUN3n30xQ0N1JgBLVXHPd",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Classical / Soundtrack"
+ },
+ "emergence|sleeptoken": {
+  "t": "Emergence",
+  "a": "Sleep Token",
+  "id": "2OMjHcniFxzijWX7EaBrXE",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Metal"
+ },
+ "shadowoverme|nineinchnails": {
+  "t": "Shadow Over Me",
+  "a": "Nine Inch Nails",
+  "id": "4bTYuyH7wejFS2e82i6pPb",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Metal"
+ },
+ "envindavsorg|darkthrone": {
+  "t": "En Vind Av Sorg",
+  "a": "Darkthrone",
+  "id": "35YArv7YwevvrButbI2bPL",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Metal"
+ },
+ "crepitatingbowelerosion|carcass": {
+  "t": "Crepitating Bowel Erosion",
+  "a": "Carcass",
+  "id": "071DyvJmbN1A7AaI4Fsq8C",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Metal"
+ },
+ "satanssword|behemoth": {
+  "t": "Satan's Sword (I Have Become)",
+  "a": "Behemoth",
+  "id": "0V6jcSBFH5s5xBm1r9AwMc",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Metal"
+ },
+ "justinesoakedinblood|belphegor": {
+  "t": "Justine: Soaked in Blood",
+  "a": "Belphegor",
+  "id": "31RlV2NBYzl5qOQmm59Ic4",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Metal"
+ },
+ "nwo|iprevail": {
+  "t": "NWO",
+  "a": "I Prevail",
+  "id": "3m9W7HVKnIHDXqpOZrXzJh",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Metal"
+ },
+ "signs|caskets": {
+  "t": "Signs",
+  "a": "Caskets",
+  "id": "7v6YqvhuUAJXn08bOT9JBs",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Metal"
+ },
+ "mull|sithuaye": {
+  "t": "Mull",
+  "a": "Sithu Aye",
+  "id": "77vGARMzZMAVZiL3igETBS",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Metal"
+ },
+ "kekule|vitalism": {
+  "t": "Kekule",
+  "a": "Vitalism",
+  "id": "2DB1Yu8VXiGVCtYsGl7MmR",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Metal"
+ },
+ "dontforget|lostfrequencies": {
+  "t": "Don't Forget (About Me)",
+  "a": "Lost Frequencies",
+  "id": "7mIwqQouqiZVRYa0b13RLK",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Folk / World / Latin"
+ },
+ "wurlitzer|chrisstaples": {
+  "t": "Wurlitzer",
+  "a": "Chris Staples",
+  "id": "19t2LnsJYZhTtcGnuwo7LS",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Folk / World / Latin"
+ },
+ "vetiver|hurrayfortheriffraff": {
+  "t": "Vetiver",
+  "a": "Hurray For The Riff Raff",
+  "id": "64VvHK2vOuJtNlK5Bpo6Cm",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Folk / World / Latin"
+ },
+ "waitingaroundtodie|thebegoodtanyas": {
+  "t": "Waiting Around To Die",
+  "a": "The Be Good Tanyas",
+  "id": "0AduS1e4FWNLdnUNmMwQQd",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Folk / World / Latin"
+ },
+ "shelterme|tabbenoit": {
+  "t": "Shelter Me",
+  "a": "Tab Benoit",
+  "id": "0Wv8SrR4kycxh3GIpl2adV",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Folk / World / Latin"
+ },
+ "hardtimes|jjcale": {
+  "t": "Hard Times",
+  "a": "J.J. Cale",
+  "id": "24fGSj1TkJ95FjDsIxV854",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Folk / World / Latin"
+ },
+ "fadeoutlines|theavener": {
+  "t": "Fade Out Lines - The Avener Rework",
+  "a": "The Avener",
+  "id": "1gOANd4qcnkftl869IOvBu",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Folk / World / Latin"
+ },
+ "slaboday|snowywhite": {
+  "t": "Slabo Day",
+  "a": "Snowy White",
+  "id": "6XaNSS7E0cJwuBAV7epBi9",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Folk / World / Latin"
+ },
+ "somedays|sonnyfodera": {
+  "t": "Somedays",
+  "a": "Sonny Fodera",
+  "id": "3wo3d0I5H8KjkwGvnz8WbB",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Folk / World / Latin"
+ },
+ "givingme|jazzy": {
+  "t": "Giving Me",
+  "a": "Jazzy",
+  "id": "1ACFweuuvf6MHtptObgreR",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Folk / World / Latin"
+ },
+ "loco|beele": {
+  "t": "Loco - Remix",
+  "a": "Beéle",
+  "id": "6nGM44ZP7vSo0istUW2MOq",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Hip-Hop / Rap"
+ },
+ "ritmo|blackeyedpeas": {
+  "t": "RITMO (Bad Boys For Life) - SWACQ Remix",
+  "a": "Black Eyed Peas",
+  "id": "7y8640nYBFsMcXOkKGyZDB",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Hip-Hop / Rap"
+ },
+ "nuncasapo|anuelaa": {
+  "t": "Nunca Sapo",
+  "a": "Anuel AA",
+  "id": "630ryPVdooTZr78p63sCFB",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Hip-Hop / Rap"
+ },
+ "diosteguarde|nengoflow": {
+  "t": "Dios Te Guarde",
+  "a": "Ñengo Flow",
+  "id": "1phUFVSRRtIhAS8WN1cOlF",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Hip-Hop / Rap"
+ },
+ "sucia|kehlani": {
+  "t": "Sucia (feat. Jill Scott & Young Miko)",
+  "a": "Kehlani",
+  "id": "6DaOjQgLWflvPeEbL0incg",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Hip-Hop / Rap"
+ },
+ "estoypati|brytiago": {
+  "t": "Estoy Pa' Ti",
+  "a": "Brytiago",
+  "id": "4KYEVjuYfB2qaA5paEB4kn",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Hip-Hop / Rap"
+ },
+ "sevenyearsofbadluckforfun|thegaslampkiller": {
+  "t": "Seven Years of Bad Luck for Fun",
+  "a": "The Gaslamp Killer",
+  "id": "19MLEXkDvAQlHWFmiF6wwV",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Hip-Hop / Rap"
+ },
+ "speakinggently|badbadnotgood": {
+  "t": "Speaking Gently",
+  "a": "BADBADNOTGOOD",
+  "id": "4B61IBnoLZOUO3RWRVzUJ1",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Hip-Hop / Rap"
+ },
+ "crush|ajtracey": {
+  "t": "Crush (feat. Jorja Smith)",
+  "a": "AJ Tracey",
+  "id": "3cqAMw4w9px9nAV6iROr0a",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Hip-Hop / Rap"
+ },
+ "walkonby|nxworries": {
+  "t": "WalkOnBy (feat. Earl Sweatshirt & Rae Khalil)",
+  "a": "NxWorries",
+  "id": "36dXojpK4JbefZoCLRVVMF",
+  "first": "2026-12-06",
+  "weeks": [
+   "2026-W49"
+  ],
+  "group": "Hip-Hop / Rap"
  }
 }
